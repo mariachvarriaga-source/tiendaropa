@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>VELVET VOID</title>
+
+<!-- FUENTE PREMIUM -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="nav glass">
+  <h2>VELVET VOID</h2>
+  <div onclick="toggleCart()">🛒 <span id="count">0</span></div>
+</header>
+
+<section class="hero">
+  <div class="hero-text reveal">
+    <h1>NEW ERA</h1>
+    <button onclick="scrollToProducts()">SHOP</button>
+  </div>
+</section>
+
+<div class="filters reveal">
+  <button onclick="filter('all')">All</button>
+  <button onclick="filter('vestido')">Vestidos</button>
+  <button onclick="filter('chaqueta')">Chaquetas</button>
+</div>
+
+<section id="products" class="grid"></section>
+
+<!-- MODAL -->
+<div id="modal" class="modal glass">
+  <div class="box">
+    <span onclick="closeModal()">×</span>
+    <img id="mImg">
+    <h3 id="mTitle"></h3>
+    <p id="mPrice"></p>
+    <button onclick="addCart()">Add</button>
+  </div>
+</div>
+
+<!-- CARRITO -->
+<div id="cart" class="cart glass">
+  <h3>Carrito</h3>
+  <ul id="list"></ul>
+  <p>$<span id="total">0</span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
